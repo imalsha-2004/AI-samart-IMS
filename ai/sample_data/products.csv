@@ -1,0 +1,41 @@
+product_id,name,category,barcode,sku,unit_price,cost_price,reorder_level,status
+1,Wireless Headphones,Electronics,754-2824-125,SKU-0001,79.99,45.0,28,active
+2,Smartphone Case,Electronics,381-5012-328,SKU-0002,19.99,8.0,9,active
+3,USB-C Charger,Electronics,854-2679-792,SKU-0003,24.99,12.0,28,active
+4,Bluetooth Speaker,Electronics,658-2424-704,SKU-0004,49.99,28.0,18,active
+5,Laptop Stand,Electronics,132-1488-195,SKU-0005,39.99,18.0,11,active
+6,Cotton T-Shirt,Clothing,338-9279-716,SKU-0006,29.99,12.0,5,active
+7,Denim Jeans,Clothing,674-4257-833,SKU-0007,59.99,28.0,25,active
+8,Winter Jacket,Clothing,818-9928-529,SKU-0008,129.99,65.0,12,active
+9,Running Shoes,Clothing,559-5557-928,SKU-0009,89.99,45.0,5,active
+10,Wool Scarf,Clothing,877-3615-814,SKU-0010,24.99,10.0,18,active
+11,Green Tea (50 pack),Food & Beverages,448-5552-259,SKU-0011,14.99,6.0,11,active
+12,Organic Coffee Beans,Food & Beverages,881-6514-204,SKU-0012,22.99,11.0,7,active
+13,Dark Chocolate Bar,Food & Beverages,489-2584-467,SKU-0013,5.99,2.5,16,active
+14,Almond Milk (6 pack),Food & Beverages,718-5333-926,SKU-0014,18.99,9.0,6,active
+15,Protein Bars (12 pack),Food & Beverages,847-8527-649,SKU-0015,28.99,15.0,8,active
+16,A4 Printer Paper,Office Supplies,487-2291-665,SKU-0016,12.99,6.0,14,active
+17,Ballpoint Pens (50),Office Supplies,949-6925-691,SKU-0017,8.99,3.5,11,active
+18,Sticky Notes (12 pk),Office Supplies,821-2139-146,SKU-0018,6.99,2.5,26,active
+19,Desk Organizer,Office Supplies,333-5741-181,SKU-0019,34.99,18.0,12,active
+20,Whiteboard Markers,Office Supplies,987-2654-489,SKU-0020,9.99,4.0,13,active
+21,Face Moisturizer,Health & Beauty,564-6977-266,SKU-0021,24.99,12.0,16,active
+22,Shampoo (500ml),Health & Beauty,463-4432-786,SKU-0022,16.99,8.0,13,active
+23,Toothpaste (3 pk),Health & Beauty,818-2169-723,SKU-0023,11.99,5.0,25,active
+24,Hand Sanitizer,Health & Beauty,275-9751-846,SKU-0024,7.99,3.0,12,active
+25,Vitamin C Supplement,Health & Beauty,267-8573-488,SKU-0025,19.99,9.0,13,active
+26,Indoor Plant Pot,Home & Garden,755-4598-801,SKU-0026,44.99,22.0,15,active
+27,Scented Candle,Home & Garden,963-1916-334,SKU-0027,19.99,8.0,6,active
+28,Throw Pillow,Home & Garden,924-6168-510,SKU-0028,29.99,14.0,13,active
+29,Garden Tool Set,Home & Garden,167-4456-680,SKU-0029,54.99,30.0,27,active
+30,LED String Lights,Home & Garden,422-4483-771,SKU-0030,16.99,7.0,20,active
+31,Yoga Mat,Sports & Outdoors,505-8517-246,SKU-0031,34.99,18.0,13,active
+32,Water Bottle (1L),Sports & Outdoors,242-5040-862,SKU-0032,14.99,6.0,22,active
+33,Resistance Bands Set,Sports & Outdoors,651-5304-864,SKU-0033,24.99,12.0,23,active
+34,Camping Tent,Sports & Outdoors,538-7543-470,SKU-0034,199.99,110.0,12,active
+35,Fitness Tracker,Sports & Outdoors,241-9348-605,SKU-0035,59.99,32.0,7,active
+36,Mystery Novel,Books & Media,873-1771-981,SKU-0036,14.99,7.0,8,active
+37,Cookbook,Books & Media,256-3621-911,SKU-0037,29.99,15.0,26,active
+38,Notebook Journal,Books & Media,532-2040-494,SKU-0038,12.99,5.0,17,active
+39,Art Print (framed),Books & Media,710-8668-641,SKU-0039,49.99,22.0,13,active
+40,Puzzle (1000 pcs),Books & Media,666-1188-796,SKU-0040,19.99,9.0,28,active
